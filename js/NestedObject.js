@@ -19,5 +19,23 @@ console.log("Email:",Customer.email);
 console.log("Street:",Customer.address.street);
 console.log("City:",Customer.address.city);
 console.log("State:",Customer.address.state);
-console.log("Zip:",Customer.address.zip);
+console.log("Zip:",Customer.address.zip.up);
 console.log("Phone Numbers:",Customer.phno.join(", "));
+
+Customer.address.zip='600002';
+console.log(Customer);
+
+//DELETING PROPERTIES FROM THE OBJECT
+delete Customer.address.zip;
+delete Customer.email;
+console.log(Customer);
+
+//ADDING NEW PROPERTIES TO THE OBJECT
+Customer.gender = "Female";
+Customer.address.country = "India";
+Customer.phno.push("5555555555");
+
+//UPDATE THE EXISTING PROPERTIES
+Customer.age = 26;
+Customer.address.city = "Bangalore";
+Customer.phno.push("5555555555");
